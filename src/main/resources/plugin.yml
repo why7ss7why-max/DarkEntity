@@ -1,0 +1,13 @@
+name: DarkEntity
+version: '1.0-SNAPSHOT'
+main: me.mods.darkEntity.DarkEntity
+api-version: '1.20'
+prefix: DarkEntity
+authors: [ uuun ]
+description: Plugin for bypass a many of entities
+website: https://dsc.gg/civworld
+commands:
+  de:
+    description: Main command for DarkEntity plugin
+    usage: /<command> <subcommand>
+    aliases: [darkentity, darke]
