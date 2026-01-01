@@ -3,6 +3,7 @@ version: '1.0-SNAPSHOT'
 main: me.mods.darkEntity.DarkEntity
 api-version: '1.20'
 prefix: DarkEntity
+depend: [DarkAPI]
 authors: [ uuun ]
 description: Plugin for bypass a many of entities
 website: https://dsc.gg/civworld
